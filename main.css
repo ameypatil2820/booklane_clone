@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+
+.amey{
+    animation: aditya 15s ease-in-out infinite;
+    -webkit-animation: aditya 15s ease-in-out infinite;
+}
+
+    @keyframes aditya{
+        0% { transform: translateY(0%); -webkit-transform: translateY(0%); -moz-transform: translateY(0%); -ms-transform: translateY(0%); -o-transform: translateY(0%); }
+  100% { transform: translateY(-400px); -webkit-transform: translateY(-400px); -moz-transform: translateY(-400px); -ms-transform: translateY(-400px); -o-transform: translateY(-400px); }
+    }
+
+
+
